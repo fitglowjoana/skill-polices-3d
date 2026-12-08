@@ -8,7 +8,7 @@ Des titres en 3D esthétiques (fourrure, chrome, glace, miel, rubis, néon…) p
 
 ## Installer la skill dans Claude
 
-1. Télécharge la skill : **[polices.zip](https://github.com/fitglowjoana/skill-polices-3d/releases/latest/download/polices.zip)** (ne pas utiliser le bouton vert « Code », son zip ne s'installe pas dans Claude).
+1. Télécharge la skill : **[polices.zip](https://github.com/fitglowjoana/skill-polices-3d/raw/main/polices.zip)** (ne pas utiliser le bouton vert « Code », son zip ne s'installe pas dans Claude).
 2. Dans Claude (claude.ai ou l'application) : **Plugins** dans la barre de gauche, puis **Ajouter › Importer un plugin**, et choisis `polices.zip`.
    Si ta barre de gauche affiche **Personnaliser** : **Personnaliser › Skills**, bouton **+**, **Créer une skill › Importer une skill**.
 3. Demande à Claude : « Fais-moi un titre 3D en miel avec mon prénom » : il suit la méthode de la skill.
